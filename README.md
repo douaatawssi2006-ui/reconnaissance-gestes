@@ -3,7 +3,7 @@
 Mini-projet de vision artificielle : segmentation par soustraction d'arrière-plan, descripteurs
 pixels bruts ou HOG, classification k-NN ou SVM, et diaporama commandé par gestes.
 
-Membres du groupe : à compléter
+Membres du groupe : DOUAA TAWSSI,MARWA MELLAH,SAFAA MELLAH
 
 ## Installation
 
