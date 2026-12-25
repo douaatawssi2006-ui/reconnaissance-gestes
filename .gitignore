@@ -1,0 +1,8 @@
+# Images des participants : partagées par un lien privé, jamais sur Git
+dataset/
+models/
+captures/
+resultats/
+images/
+__pycache__/
+.venv/
